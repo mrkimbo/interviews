@@ -1,0 +1,28 @@
+{
+  "name": "zendesk-search",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "debug": "node src/index.js --debug",
+    "test": "jest",
+    "lint": "prettier --config .prettierrc --write \"src/**/*.js\""
+  },
+  "keywords": [],
+  "author": "Kim Holland <mrkimholland@gmail.com>",
+  "license": "ISC",
+  "engines": {
+    "node": "^10"
+  },
+  "dependencies": {
+    "chalk": "^2.4.2",
+    "clear": "^0.1.0",
+    "date-fns": "^1.30.1",
+    "inquirer": "^6.5.0"
+  },
+  "devDependencies": {
+    "jest": "^24.8.0",
+    "prettier": "^1.18.2"
+  }
+}
